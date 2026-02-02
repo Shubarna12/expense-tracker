@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>My Expense Tracker</h1>
+    <p>Track your monthly spending</p>
+
+    <!-- Cards -->
+    <div class="cards">
+        <div class="card">Total Spent<br>₹ 12500</div>
+        <div class="card">Highest Category<br>Shopping</div>
+        <div class="card">Current Month<br>February</div>
+    </div>
+
+    <!-- Categories -->
+    <h2>Expense Categories</h2>
+    <div class="category">
+        <span>Food</span>
+        <span>₹ 3000</span>
+    </div>
+    <div class="category">
+        <span>Transport</span>
+        <span>₹ 2000</span>
+    </div>
+    <div class="category">
+        <span>Shopping</span>
+        <span>₹ 5000</span>
+    </div>
+    <div class="category">
+        <span>Entertainment</span>
+        <span>₹ 2500</span>
+    </div>
+
+    <!-- Transactions -->
+    <h2>Recent Transactions</h2>
+    <div class="transaction">Grocery - 01 Feb - ₹1200</div>
+    <div class="transaction">Bus Pass - 03 Feb - ₹800</div>
+    <div class="transaction">Online Buy - 05 Feb - ₹2000</div>
+
+</body>
+</html>
